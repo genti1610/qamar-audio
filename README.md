@@ -1,2 +1,21 @@
-# qamar-audio
-Audio-Einheiten (Releases) für Qamar
+# Qamar Audio-Einheiten & Transkripte
+
+Komprimierte deutsche Sprach-Einheiten (`.m4a`, Releases `v1`) sowie alle vollständigen, zeitlich synchronisierten Texte (`transkripte/`) für **Qamar › Praxis › Hören**.
+
+| Nr. | Titel | Format | Dauer | Text / Transkript | Audio |
+| :---: | :--- | :--- | :---: | :--- | :--- |
+| 01 | Die Geschichte des Korans | Erzählung | 22:12 | [Markdown](transkripte/01-geschichte-des-korans.md) · [JSON](transkripte/01-geschichte-des-korans.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/01-geschichte-des-korans.m4a) |
+| 02 | Das Leben des Propheten ﷺ – Von Mekka bis Medina | Erzählung | 22:09 | [Markdown](transkripte/02-sira-des-propheten.md) · [JSON](transkripte/02-sira-des-propheten.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/02-sira-des-propheten.m4a) |
+| 03 | Die Propheten vor Muḥammad ﷺ | Erzählung | 21:04 | [Markdown](transkripte/03-propheten-geschichten.md) · [JSON](transkripte/03-propheten-geschichten.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/03-propheten-geschichten.m4a) |
+| 04 | Tauḥīd & die Grundlagen der ʿAqīda | Erzählung | 22:00 | [Markdown](transkripte/04-tauhid-und-aqida.md) · [JSON](transkripte/04-tauhid-und-aqida.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/04-tauhid-und-aqida.m4a) |
+| 05 | Die Welt des Verborgenen: Engel & Dschinn | Erzählung | 21:19 | [Markdown](transkripte/05-engel-und-dschinn.md) · [JSON](transkripte/05-engel-und-dschinn.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/05-engel-und-dschinn.m4a) |
+| 06 | Tod, Grab, Barzakh & der Jüngste Tag | Erzählung | 22:16 | [Markdown](transkripte/06-tod-grab-und-juengster-tag.md) · [JSON](transkripte/06-tod-grab-und-juengster-tag.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/06-tod-grab-und-juengster-tag.m4a) |
+| 07 | Die Zeichen der Stunde | Erzählung | 21:33 | [Markdown](transkripte/07-zeichen-der-stunde.md) · [JSON](transkripte/07-zeichen-der-stunde.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/07-zeichen-der-stunde.m4a) |
+| 08 | Ikhlāṣ, Taqwā & Tawakkul – Arbeit am Herzen | Erzählung | 18:31 | [Markdown](transkripte/08-arbeit-am-herzen.md) · [JSON](transkripte/08-arbeit-am-herzen.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/08-arbeit-am-herzen.m4a) |
+| 09 | Ṣabr, Shukr & Prüfungen bestehen | Erzählung | 20:51 | [Markdown](transkripte/09-sabr-shukr-pruefungen.md) · [JSON](transkripte/09-sabr-shukr-pruefungen.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/09-sabr-shukr-pruefungen.m4a) |
+| 10 | Ein Tag nach der Sunna | Erzählung | 19:42 | [Markdown](transkripte/10-ein-tag-nach-der-sunna.md) · [JSON](transkripte/10-ein-tag-nach-der-sunna.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/10-ein-tag-nach-der-sunna.m4a) |
+| 11 | Die Ṣaḥāba, die vier Kalifen & das Goldene Zeitalter | Gespräch | 32:36 | [Markdown](transkripte/11-sahaba-kalifen-und-geschichte.md) · [JSON](transkripte/11-sahaba-kalifen-und-geschichte.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/11-sahaba-kalifen-und-geschichte.m4a) |
+| 12 | Wie die Sunna bewahrt wurde – Die Hadith-Sammler | Gespräch | 31:38 | [Markdown](transkripte/12-geschichte-der-hadith-sammler.md) · [JSON](transkripte/12-geschichte-der-hadith-sammler.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/12-geschichte-der-hadith-sammler.m4a) |
+| 13 | Die vier großen Imāme & die Entstehung der Rechtsschulen | Gespräch | 30:51 | [Markdown](transkripte/13-vier-imame-und-rechtsschulen.md) · [JSON](transkripte/13-vier-imame-und-rechtsschulen.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/13-vier-imame-und-rechtsschulen.m4a) |
+| 14 | Strömungen & Gruppen in der islamischen Geschichte | Gespräch | 31:20 | [Markdown](transkripte/14-stroemungen-und-gruppen.md) · [JSON](transkripte/14-stroemungen-und-gruppen.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/14-stroemungen-und-gruppen.m4a) |
+| 15 | Gelehrte, die die Umma prägten | Gespräch | 31:34 | [Markdown](transkripte/15-grosse-gelehrte-der-umma.md) · [JSON](transkripte/15-grosse-gelehrte-der-umma.json) | [Audio (.m4a)](https://github.com/genti1610/qamar-audio/releases/download/v1/15-grosse-gelehrte-der-umma.m4a) |
